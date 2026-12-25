@@ -707,9 +707,14 @@ img, svg { display: block; max-width: 100%; }
 .footer-inner {
   display: flex;
   flex-wrap: wrap;
-  align-items: center;
+  align-items: flex-start;
   justify-content: space-between;
-  gap: 1rem 2rem;
+  gap: 1.25rem 2.2rem;
+}
+.footer-col {
+  display: flex;
+  flex-direction: column;
+  gap: 0.45rem;
 }
 .footer-brand {
   display: flex;
@@ -717,9 +722,54 @@ img, svg { display: block; max-width: 100%; }
   gap: 0.55rem;
 }
 .footer-brand svg { width: 22px; height: 22px; }
+.footer-creators {
+  display: flex;
+  flex-direction: column;
+  gap: 0.3rem;
+}
+.creators-label {
+  font-size: 0.76rem;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  color: var(--muted);
+  opacity: 0.85;
+}
+.creators-list {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.45rem;
+  color: var(--text);
+  font-weight: 600;
+}
+.creators-amp {
+  color: var(--muted);
+  font-weight: 400;
+}
+.creator-name {
+  color: var(--text);
+}
+.ig-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.38rem;
+  color: var(--text);
+  font-weight: 600;
+  width: fit-content;
+  transition: color 0.16s ease;
+}
+.ig-link svg {
+  width: 15px;
+  height: 15px;
+  flex-shrink: 0;
+  color: var(--accent);
+}
+.ig-link:hover { color: var(--accent); }
 .footer-links {
   display: flex;
   flex-wrap: wrap;
+  align-items: center;
   gap: 0.4rem 1.25rem;
 }
 .footer-links a:hover { color: var(--text); }
