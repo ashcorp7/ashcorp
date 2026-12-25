@@ -4,7 +4,7 @@ Clean, Odoo-inspired static homepage for **AshCorp** — dark canvas default wit
 
 ## Highlights
 - **Full-bleed dusk hero** using `assets/images/hero.jpg`, friendly `Caveat` kicker, vermilion brush underline, and direct **Open Internify** CTA.
-- **Odoo-style app launcher** featuring **Internify** (clickable card opening `https://ashcorps.github.io/Internify/`, direct v1.6 APK download, and quick-info modal — noting **QBank is coming soon in Premium**) plus a **`+ Coming soon`** tile that jumps straight to the message composer with `App idea` selected.
+- **Odoo-style app launcher** featuring **Internify** (clickable card opening `https://ashcorp7.github.io/Internify/`, direct v1.6 APK download, and quick-info modal — noting **QBank is coming soon in Premium**) plus a **`+ Coming soon`** tile that jumps straight to the message composer with `App idea` selected.
 - **Simple About & Contact sections** with copy-email feedback and a topic-aware message form (`ashcorp310@gmail.com`).
 
 ## Preview Locally
